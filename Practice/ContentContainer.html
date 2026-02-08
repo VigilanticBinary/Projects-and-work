@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="ContentContainer.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+<button onclick=
+"console.log(`F9 Launches: ${F9launches}`)">
+
+  Show F9 launches
+
+</button>
+<button onclick=
+"F9launches ++;
+console.log(`Falcon 9 launched!\nF9 Launches: ${F9launches}`)"
+
+>Launch A Falcon 9!
+
+</button>
+<button onclick=
+"F9launches = 0
+console.log(`F9 Launches: ${F9launches}`)"
+
+>Reset Launches
+
+</button>
+<button onclick=
+"
+if (minorAge)
+{
+  console.log(`You are not can not drive a car`)
+}else{
+  console.log(`You can drive a car`)
+}"
+>
+I am below 16
+</button>
+<button onclick=
+"
+  if(eligibleAge)
+  {
+    console.log(`You can drive a car`)
+  }else{
+    console.log(`You can not drive a car`)
+  }">
+I am 16 and above
+</button>
+<section class="RPS-Advanced">
+<p>
+<button class="Rock-button" onclick="
+   computerMove = pickComputerMove();
+  playGame('Rock');
+  ">
+  Rock
+
+</button>
+<button class = "Paper-button" onclick="
+   computerMove = pickComputerMove();
+  playGame('Paper');
+">
+Paper
+
+</button>
+<button class="Scissors-button" onclick="
+   computerMove = pickComputerMove();
+  playGame('Scissors');
+">
+Scissors
+
+</button>
+<button onclick=
+"
+score.Wins = 0;
+score.Losses =0;
+score.Ties =0;
+localStorage.removeItem('score');
+updateScore();
+"
+>
+Reset score
+</button>
+</p>
+<p class="Result-tab"></p>
+<p class="Move-tab"></p>
+<p class="Score-tab"></p>
+
+
+</section>
+<section class="Document-object-model">
+<p>
+  <button class="Sign-in-button"
+  onclick="
+  signedInVerify()
+  "
+  onkeydown="signInHotkey(hotkeyEvent)">
+  Sign in
+  </button>
+</p>
+</section>
+<section>
+<p>amazon shipping calculator</p>
+<input  class="inputQuery" placeholder="Cost of order" onkeydown="handleCostKeydown(event)">
+
+<button onclick="CalcCost()">Calculate</button>
+<p class="Totals"></p>
+</section>
+<script src ="JSPlaceholder.js" defer>
+</script>
+</body>
+</html>

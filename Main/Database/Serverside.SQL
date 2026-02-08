@@ -1,0 +1,1 @@
+CREATE TABLE transaction_info_table

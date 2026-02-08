@@ -1,0 +1,203 @@
+.header-main{
+  display: flex;
+  flex-direction: row;
+  background-color: transparent;
+  row-gap: 40px;
+  overflow: hidden;
+  position: fixed;
+  top: 0px;
+  right: 0%;
+  left: -0%;
+  z-index: 1;
+}
+.left-header,
+.middle-header,
+.right-header{
+  display: flex;
+  flex-direction: row;
+  row-gap: 40px;
+}
+.left-header{
+  display: flex;
+  flex-direction: row;
+  flex: 0.5;
+}
+.spacex-logo{
+  display: flex;
+  flex-direction: row;
+  max-height: 100%;
+  max-width: 100%;
+  width: 90px;
+}
+.link-grid{
+  display: flex;
+  flex-direction: row;
+  gap: 90px;
+  flex: 1;
+  overflow: hidden;
+}
+.links{
+  text-decoration: none;
+  display: inline-block;
+  font-family: "kanit";
+  color: white;
+  height: 30px;
+  margin-top: 30px;
+  font-size: 20px;
+  flex-wrap: wrap;
+}
+.right-header{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  flex: 0.45;
+}
+.burger-menu{
+  max-width: 100%;
+  max-height: 100%;
+  width: 20px;
+}
+.Main-container{
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  top: 1;
+}
+.test-text{
+  font-family: "kanit";
+  font-size: 100px;
+  margin: 0;
+}
+.F9-landing{
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  background-size: cover;
+}
+.F9-text-elements{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  bottom: 990px;
+  left: 160px;
+  height: fit-content;
+  justify-content: center;
+
+}
+
+@media(max-width: 1850px){
+  .F9-text-elements{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    bottom: 940px;
+    left: 160px;
+    justify-content: center;
+    height: fit-content;
+  }
+}
+@media(max-width: 1750px){
+  .F9-text-elements{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    bottom: 890px;
+    left: 160px;
+    justify-content: center;
+    height: fit-content;
+  }
+}
+@media(max-width: 1668px){
+  .F9-text-elements{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    bottom: 840px;
+    left: 160px;
+    justify-content: center;
+    height: fit-content;
+  }
+}
+
+.F9-desc{
+  font-family: "kanit";
+  font-size: 5vmax;
+  margin: 0;
+  width: fit-content;
+  color: whitesmoke;
+  font-size: 2rem;
+  font-size: clamp(2rem, 1.8rem + 1vw, 3rem);
+  white-space: nowrap;
+}
+.F9-desc-2{
+  font-family: "kanit";
+  font-size: 3vmax;
+  margin: 0;
+  width: 500px;
+  max-width: 100%;
+  max-height: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  line-height: 65px;
+  font-size: 2rem;
+  font-size: clamp(2rem, 1.8rem + 1vw, 3rem);
+}
+.F9-button{
+  position: relative;
+  bottom: 330px;
+  right: 350px;
+  height: fit-content;
+}
+.Button{
+  display: inline-block;
+  background-color: transparent;
+  border-radius: 2px;
+  border-color: white;
+  border-width: 1px;
+  padding: 20px;
+  border-style: solid;
+  width: 25vw;
+  transition: background-color 2s;
+}
+.Button:hover{
+  background-color: rgba(255, 255, 255, 0.336);
+  color: transparent;
+  transition: background-color 2s;
+}
+@media(max-width: 1340px){
+  .Button{
+    padding: 5px;
+    width: 30vw;
+    position: relative;
+    bottom: -90px;
+  }
+}
+.link-button{
+  text-decoration: none;
+  font-family: "kanit";
+  color: whitesmoke;
+  font-size: 50px;
+  font-weight: lighter;
+}
+.Falcon-heavy{
+  position: absolute;
+  margin-top: -4px;
+  margin-bottom: 0px;
+  margin-right: 0px;
+  margin-left: 0px;
+  object-fit: cover
+  ;
+  background-size: cover;
+  overflow: hidden;
+}
+.FH-launch{
+  position: relative;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  background-size: cover;
+}

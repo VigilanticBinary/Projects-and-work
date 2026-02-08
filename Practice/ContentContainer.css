@@ -1,0 +1,51 @@
+.Sign-in-button{
+  font-family: "kanit","Calibri Light";
+  ;
+  font-weight: 300;
+  font-size: 30px;
+  color: white;
+  background-color: rgb(0, 0, 0);
+  border: 0px;
+  padding: 10px 10px 10px 10px;
+  border-radius: 10%;
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%)
+  ;
+  text-align: center;
+}
+.Sign-in-button:hover{
+  opacity: 0.7;
+  transition: opacity 0.5s;
+  background-color: white;
+  color: black;
+  transition: color 0.5s ease;
+  transition: background-color 0.5s ease;
+}
+  .Sign-in-button:not(:hover)
+  {
+    background-color: black;
+    color: white;
+    transition: background-color 0.5s ease, color 0.5s ease;
+  }
+.Score-tab{
+  display: inline-block;
+}
+.Result-tab,
+.Moves-tab{
+  display: inline-block;
+}
+.Signed-in-button
+{
+  background-color: black;
+  color: white;
+  transition: color 1s ease-in-out;
+  transition: background-color 1s ease-in-out;
+  animation: translateY(-50%) 0.5s ease-in-out;
+}
+body
+{
+  font-family: 'kanit';
+}
